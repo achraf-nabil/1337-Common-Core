@@ -3,6 +3,7 @@
 void	push_stack(t_stack *src, t_stack *dest)
 {
 	t_node	*temp;
+
 	if (!src || src->size == 0)
 		return ;
 	temp = src->top;
